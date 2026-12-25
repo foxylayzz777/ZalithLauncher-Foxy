@@ -73,7 +73,12 @@
 
 ## Download
 
-Version **1.0.0** (64-bit) is currently in phone testing — there is **no public APK release yet**. When it is ready, the download will be announced on the [FoxyPlayzZ YouTube channel](https://youtube.com/@foxyplayzz). Please don't download "ZalithLauncher 1.0.0" APKs from random sites claiming to be this fork.
+**[Download ZalithLauncher 1.0.0](https://github.com/foxylayzz777/ZalithLauncher-Foxy/releases/tag/v1.0.0)**
+
+- **64-bit** — for most modern phones (arm64-v8a). Recommended.
+- **32-bit** — only for older 32-bit phones (armeabi-v7a).
+
+Please download only from this GitHub release — don't download "ZalithLauncher 1.0.0" APKs from random sites claiming to be this fork. Updates are announced on the [FoxyPlayzZ YouTube channel](https://youtube.com/@foxyplayzz).
 
 ## License
 
