@@ -15,6 +15,10 @@
 
 </div>
 
+> [!IMPORTANT]
+> ## ⭐ Star this repository!
+> **The more support this project gets, the more updates will come.** If you enjoy ZalithLauncher, please give this repo a star — it really helps and motivates future development. Thank you! 🙏
+
 ---
 
 ## About
