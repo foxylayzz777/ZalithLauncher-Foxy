@@ -1,65 +1,90 @@
 <div align="center">
-    <img width="256" src="ZalithLauncher/src/main/res/drawable/app_name_title.png"></img>
+
+# ZalithLauncher
+
+### Minecraft: Java Edition on Android — latest versions, premium look
+
+**ZalithLauncher Fork by FoxyPlayzZ**
+
+[![Version](https://img.shields.io/badge/version-1.0.0-2ea44f?style=for-the-badge)](#features)
+[![Android](https://img.shields.io/badge/Android-64--bit-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#download)
+[![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=for-the-badge)](#license)
+[![YouTube](https://img.shields.io/badge/YouTube-FoxyPlayzZ-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@foxyplayzz)
+
+<img src="docs/screenshots/home-glass.jpg" alt="ZalithLauncher Liquid Glass home screen" width="100%">
+
 </div>
+
+---
+
+## About
+
+**ZalithLauncher** is a fork of Zalith Launcher v1, rebuilt by **FoxyPlayzZ** to run the latest Minecraft: Java Edition on Android phones — with modern built-in renderers, full skin & cape support, and a premium Liquid Glass theme, while keeping the original classic look as the default.
+
+> [!NOTE]
+> Screenshots below are from a real phone test of version 1.0.0 — Minecraft 26.4.1 and 26.3 both running in-game.
+
+## Features
+
+- 🎮 **Latest Minecraft support** — launch path verified up to **Minecraft 26.4.1**
+- 🖥️ **Built-in renderers** — **MobileGlues** (default, with settings), **LTW**, **Krypton Wrapper** and **Kopper Zink**, no separate plugin hunting
+- ☕ **Java 8 / 17 / 21 / 25** included, with an automatic guard that picks the right Java for your Minecraft version
+- 👤 **Accounts in one line** — **Microsoft**, **Offline** and **Ely.by** side by side
+- 🧍 **Offline skin + cape** — pick your skin, choose from built-in capes, and preview your character in **3D** before saving
+- 🪟 **Liquid Glass theme** — translucent glass UI with frosted blur (Android 13+), plus your own **background image**
+- 🏠 **Original look by default** — the classic Zalith home screen stays untouched until you switch the theme yourself
+- 🎛️ **Control layouts** — manage and customise touch controls in the launcher
+- 📦 **Mods from Modrinth** — download mods and modpacks from inside the launcher
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/home-default.jpg" alt="Default home screen — original look">
+      <br><b>Home — original look (default)</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/home-glass.jpg" alt="Home screen with Liquid Glass theme and background image">
+      <br><b>Home — Liquid Glass theme</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/account.jpg" alt="Account page — Microsoft, Offline and Ely.by in one line">
+      <br><b>Accounts — Microsoft · Offline · Ely.by</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/skin-cape.jpg" alt="Skin and Cape picker with 3D character preview">
+      <br><b>Skin &amp; Cape — 3D preview</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/game-26.4.1.jpg" alt="Minecraft 26.4.1 title screen running on Android">
+      <br><b>Minecraft 26.4.1 in-game</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/game-26.3.jpg" alt="Minecraft 26.3 title screen running on Android">
+      <br><b>Minecraft 26.3 in-game</b>
+    </td>
+  </tr>
+</table>
+
+## Download
+
+Version **1.0.0** (64-bit) is currently in phone testing — there is **no public APK release yet**. When it is ready, the download will be announced on the [FoxyPlayzZ YouTube channel](https://youtube.com/@foxyplayzz). Please don't download "ZalithLauncher 1.0.0" APKs from random sites claiming to be this fork.
+
+## License
+
+This project is a fork of [Zalith Launcher](https://github.com/ZalithLauncher/ZalithLauncher) v1 and is open source under the **GPL-3.0** license — see [LICENSE](LICENSE). Bundled libraries keep their own licenses as listed in the upstream project.
+
+Minecraft is a trademark of Mojang AB. This project is not affiliated with Mojang or Microsoft.
+
+---
 
 <div align="center">
 
-[![Android CI](https://github.com/ZalithLauncher/ZalithLauncher/actions/workflows/android.yml/badge.svg)](https://github.com/ZalithLauncher/ZalithLauncher/actions/workflows/android.yml)
-![Downloads](https://img.shields.io/github/downloads/ZalithLauncher/ZalithLauncher/total)
-[![Sponsor](https://img.shields.io/badge/sponsor-30363D?logo=GitHub-Sponsors)](https://afdian.com/a/MovTery)
+**ZalithLauncher Fork by FoxyPlayzZ** · [YouTube: FoxyPlayzZ](https://youtube.com/@foxyplayzz)
 
 </div>
-
-- <a href="/README_ZH_CN.md">简体中文</a>丨<a href="/README-ZH_TW.md">繁體中文</a>
-- Zalith Launcher is a Minecraft launcher based on [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) that runs [Minecraft: Java Edition](https://www.minecraft.net/) on Android devices.
-- Zalith Launcher aims to enhance user experience by redesigning the app interface, adding more practical features, and lowering the barrier to entry, making it easier for more people to enjoy Minecraft.
-
-> [!WARNING]
-> Attention! This project is only a **community remake**, just like PojavLauncher is developed based on [Boardwalk](https://github.com/zhuowei/Boardwalk).  
-> We are planning to build the official website [zalithlauncher.cn](https://zalithlauncher.cn). Please note, our website domain ends with `.cn`, not `.com`! **That is not our site!** We do not participate in, accept, or trust that site! Please be careful to distinguish it and protect your personal privacy!
-
-<h2 align="center">New Features</h2>
-
-- [x] Refactored app layout for improved aesthetics and usability.
-- [x] Built-in simple file manager to eliminate worries about Android permission restrictions!
-- [x] Better version management, customizable game directory location, allowing settings in external storage directories.
-- [x] Add more renderers, with support for renderer plugins!
-- [x] Download Mods, ModPacks, resource packs, saves, and shader packs directly within the launcher!
-- [x] Customizable virtual mouse icon and launcher background image.
-- [x] Light and dark themes available.
-- [x] And more features!
-
-<h2 align="center">Screenshots</h2>
-
-![Screenshot1](/.github/images/Screenshot_Launcher_Light_EN_US.jpg)
-![Screenshot2](/.github/images/Screenshot_Launcher_Dark_EN_US.jpg)
-![Screenshot3](/.github/images/Screenshot_Game_EN_US.jpg)
-
-<h2 align="center">License</h2>
-
-- Zalith Launcher is open source under the GPL v3 license.
-
-<h2 align="center">Special Thanks</h2>
-
-This project uses several useful code libraries. Special thanks to them!
-
-#### Code Libraries Used by PojavLauncher
-
->- [Boardwalk](https://github.com/zhuowei/Boardwalk) (JVM Launcher): Unknown license / [Apache License 2.0](https://github.com/zhuowei/Boardwalk/blob/master/LICENSE) or GNU GPLv2.
->- Android Support Library: [Apache License 2.0](https://android.googlesource.com/platform/prebuilts/maven_repo/android/+/master/NOTICE.txt).
->- [GL4ES](https://github.com/PojavLauncherTeam/gl4es): [MIT License](https://github.com/ptitSeb/gl4es/blob/master/LICENSE).
->- [OpenJDK](https://github.com/PojavLauncherTeam/openjdk-multiarch-jdk8u): [GNU GPLv2 License](https://openjdk.java.net/legal/gplv2+ce.html).
->- [LWJGL3](https://github.com/PojavLauncherTeam/lwjgl3): [BSD-3 License](https://github.com/LWJGL/lwjgl3/blob/master/LICENSE.md).
->- [LWJGLX](https://github.com/PojavLauncherTeam/lwjglx) (LWJGL2 API compatibility layer for LWJGL3): Unknown license.
->- [Mesa 3D Graphics Library](https://gitlab.freedesktop.org/mesa/mesa): [MIT License](https://docs.mesa3d.org/license.html).
->- [pro-grade](https://github.com/pro-grade/pro-grade) (Java Sandbox Security Manager): [Apache License 2.0](https://github.com/pro-grade/pro-grade/blob/master/LICENSE.txt).
->- [bhook](https://github.com/bytedance/bhook) (For exit code capture): [MIT License](https://github.com/bytedance/bhook/blob/main/LICENSE).
->- [libepoxy](https://github.com/anholt/libepoxy): [MIT License](https://github.com/anholt/libepoxy/blob/master/COPYING).
->- [virglrenderer](https://github.com/PojavLauncherTeam/virglrenderer): [MIT License](https://gitlab.freedesktop.org/virgl/virglrenderer/-/blob/master/COPYING).
-
-#### Additional Code Libraries Used by Zalith Launcher
-
->- [HMCL](https://github.com/HMCL-dev/HMCL) (uses some source code): [GPL-3.0 License](https://github.com/HMCL-dev/HMCL/blob/main/LICENSE)
->- [CommonMark](https://github.com/thephpleague/commonmark) (for rendering Markdown text): [BSD-3-Clause License](https://github.com/thephpleague/commonmark/blob/2.5/LICENSE)
->- [AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations) (uses part of the animation source code): [MIT License](https://github.com/daimajia/AndroidViewAnimations/blob/master/License)
->- [TapTargetView](https://github.com/KeepSafe/TapTargetView) (for creating onboarding guides): [Apache License 2.0](https://github.com/KeepSafe/TapTargetView/blob/master/LICENSE)
